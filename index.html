@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073e3c">
+  <title>Discover Goa | Goa Trails</title>
+  <meta name="description" content="Explore the beaches, waterfalls and heritage of Goa. Find places to visit and save your own itinerary.">
+  <link rel="icon" href="sun.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="places.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="index">
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="Goa Trails home"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="48" viewBox="0 0 52 48" fill="none" aria-hidden="true">
+  <path fill="#ffcd55" d="M11 27a15 15 0 0 1 30 0c-6 3-10-4-16 0s-10-3-14 0Z"/>
+  <g stroke="#ffcd55" stroke-linecap="round" stroke-width="2.7"><path d="M26 3v5m-10-3 2 4.5M8 11l4 3M3 20l5 1m28-16-2 4.5M44 11l-4 3m9 6-5 1"/></g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3.1"><path d="M3 33c8-8 16 7 24 0s14 6 22-1M10 40c6-3 10 6 17 0s10 3 15 0"/></g>
+</svg><span>Goa Trails</span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="itineraries.html">Itineraries</a>
+        <a href="tips.html">Travel Tips</a>
+      </nav>
+      <div class="header-actions">
+        <a class="trip-link pill" href="trip.html" ><span data-icon="heart"></span>My Trip<span class="trip-count" hidden></span></a>
+        <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Discover Goa">
+      <img class="hero-photo active" src="palolem.webp" alt="A sweep of sand and palm trees at Palolem Beach" fetchpriority="high">
+      <img class="hero-photo" src="fontainhas.webp" alt="" aria-hidden="true">
+      <img class="hero-photo" src="dudhsagar.webp" alt="" aria-hidden="true">
+      <div class="container hero-inner">
+        <div class="intro">
+          <div class="eyebrow">India’s west coast</div>
+          <h1>Discover <em>Goa<svg viewBox="0 0 232 22" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M2 16Q74-4 166 3Q210 6 230 14L224 15Q126 3 20 19L4 21Z"/><path fill="currentColor" d="M42 18Q137-1 225 16Q166 7 42 20Z"/></svg></em></h1>
+          <p>From palm-lined beaches to colourful heritage streets, find your favourite corner of Goa.</p>
+          <a class="pill primary" href="destinations.html"><span data-icon="compass"></span>Explore destinations</a>
+        </div>
+        <div class="hero-base">
+          <div class="slides" role="group" aria-label="Featured scenes">
+            <button aria-label="Show Palolem Beach" aria-pressed="true"></button>
+            <button aria-label="Show Fontainhas" aria-pressed="false"></button>
+            <button aria-label="Show Dudhsagar Falls" aria-pressed="false"></button>
+          </div>
+          <div class="scene-controls">
+            <button class="caption" data-place="palolem"><span data-icon="pin"></span><span id="scene-name" aria-live="polite">Palolem Beach, Canacona</span></button>
+            <button class="round prev" aria-label="Previous scene"><span data-icon="left"></span></button>
+            <button class="round next" aria-label="Next scene"><span data-icon="right"></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container popular" id="places">
+      <div class="section-head">
+        <h2>Popular places</h2>
+        <div class="filters" role="group" aria-label="Filter destinations">
+          <button data-filter="All" aria-pressed="true">All</button>
+          <button data-filter="Beaches" aria-pressed="false"><span data-icon="waves"></span>Beaches</button>
+          <button data-filter="Heritage" aria-pressed="false"><span data-icon="landmark"></span>Heritage</button>
+          <button data-filter="Nature" aria-pressed="false"><span data-icon="leaf"></span>Nature</button>
+        </div>
+      </div>
+      <div class="cards" id="cards" aria-live="polite"></div>
+      <div class="centred"><a class="pill outline" href="destinations.html">View all destinations</a></div>
+    </section>
+    <section class="container feature">
+      <img src="divar.webp" loading="lazy" alt="A lane between palm trees and paddy fields on Divar Island">
+      <div>
+        <span class="eyebrow">Itineraries</span>
+        <h2>How much time do you have?</h2>
+        <p>Spend a day in the old quarters, add a sunset on the coast or take a third day for the islands.</p>
+        <a href="itineraries.html" class="pill dark">Choose an itinerary</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-nav"><a class="brand" href="index.html" aria-label="Goa Trails home"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="48" viewBox="0 0 52 48" fill="none" aria-hidden="true">
+  <path fill="#ffcd55" d="M11 27a15 15 0 0 1 30 0c-6 3-10-4-16 0s-10-3-14 0Z"/>
+  <g stroke="#ffcd55" stroke-linecap="round" stroke-width="2.7"><path d="M26 3v5m-10-3 2 4.5M8 11l4 3M3 20l5 1m28-16-2 4.5M44 11l-4 3m9 6-5 1"/></g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3.1"><path d="M3 33c8-8 16 7 24 0s14 6 22-1M10 40c6-3 10 6 17 0s10 3 15 0"/></g>
+</svg><span>Goa Trails</span></a>
+        <nav aria-label="Footer"><a href="index.html" aria-current="page">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="itineraries.html">Itineraries</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="trip.html">My Trip</a></nav>
+      </div>
+      <div class="credit"><span>Goa Trails · A student travel guide</span><span>AI-generated illustrations of real places</span></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="place-title">
+    <button class="dismiss round" aria-label="Close details"><span data-icon="close"></span></button>
+    <div id="detail"></div>
+  </dialog>
+  <div class="toast" role="status"></div>
+</body>
+</html>

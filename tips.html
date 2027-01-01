@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073e3c">
+  <title>Travel Tips | Goa Trails</title>
+  <meta name="description" content="Plan your journey through Goa with local travel tips, packing ideas and information on visiting heritage sites.">
+  <link rel="icon" href="sun.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="places.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="tips">
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="Goa Trails home"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="48" viewBox="0 0 52 48" fill="none" aria-hidden="true">
+  <path fill="#ffcd55" d="M11 27a15 15 0 0 1 30 0c-6 3-10-4-16 0s-10-3-14 0Z"/>
+  <g stroke="#ffcd55" stroke-linecap="round" stroke-width="2.7"><path d="M26 3v5m-10-3 2 4.5M8 11l4 3M3 20l5 1m28-16-2 4.5M44 11l-4 3m9 6-5 1"/></g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3.1"><path d="M3 33c8-8 16 7 24 0s14 6 22-1M10 40c6-3 10 6 17 0s10 3 15 0"/></g>
+</svg><span>Goa Trails</span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="itineraries.html">Itineraries</a>
+        <a href="tips.html" aria-current="page">Travel Tips</a>
+      </nav>
+      <div class="header-actions">
+        <a class="trip-link pill" href="trip.html" ><span data-icon="heart"></span>My Trip<span class="trip-count" hidden></span></a>
+        <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container inner">
+      <div class="page-heading">
+        <div><div class="eyebrow">Before you go</div>
+          <h1>Travel tips</h1>
+          <p>A few things to plan before your first day in Goa.</p>
+        </div>
+      </div>
+      <div class="tips-layout">
+        <img src="cola.webp" alt="The lagoon and sandy shore of Cola Beach">
+        <section class="advice" aria-label="Common questions">
+          <details open><summary>Where should I start?</summary>
+            <p>For a day of architecture, pair Panaji with Old Goa. If you’d like a slower day by the water, pick a base near Palolem and take a walk at Agonda. Leave the northern beaches for another day.</p></details>
+          <details><summary>What changes during the monsoon?</summary>
+            <p>Keep your plans flexible during the rains. A forest road, beach activity or waterfall visit may close at short notice. Check <a href="https://forest.goa.gov.in/" target="_blank" rel="noopener">Goa Forest Department</a> updates for protected areas. Keep an indoor stop in reserve.</p></details>
+          <details><summary>How should I plan transport?</summary>
+            <p>Group stops by area before choosing a bus or taxi. For Divar or Chorão, check the return ferry timings at the jetty before you cross. Each place guide includes a map link for checking distances.</p></details>
+          <details><summary>What should I pack?</summary>
+            <p>Bring comfortable walking shoes, a refillable bottle, a hat and a light rain layer. Pack something that covers your shoulders and knees if you plan to visit a place of worship.</p></details>
+          <details><summary>Can I take photos everywhere?</summary>
+            <p>Many colourful buildings in Fontainhas are private homes. Respect signs, keep doorways clear and ask before photographing residents. At churches, follow the photography rules at the entrance and give worshippers space.</p></details>
+          <details><summary>How do I keep my trip offline?</summary>
+            <p>Tap a heart to save a place. In <a href="trip.html">My Trip</a>, arrange your stops and choose Download trip. The text file includes all your notes and map links. Opening maps requires an internet connection.</p></details>
+        </section>
+      </div>
+      <p class="references">For local updates, visit <a href="https://goa-tourism.com/" target="_blank" rel="noopener">Goa Tourism</a>.</p>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-nav"><a class="brand" href="index.html" aria-label="Goa Trails home"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="48" viewBox="0 0 52 48" fill="none" aria-hidden="true">
+  <path fill="#ffcd55" d="M11 27a15 15 0 0 1 30 0c-6 3-10-4-16 0s-10-3-14 0Z"/>
+  <g stroke="#ffcd55" stroke-linecap="round" stroke-width="2.7"><path d="M26 3v5m-10-3 2 4.5M8 11l4 3M3 20l5 1m28-16-2 4.5M44 11l-4 3m9 6-5 1"/></g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3.1"><path d="M3 33c8-8 16 7 24 0s14 6 22-1M10 40c6-3 10 6 17 0s10 3 15 0"/></g>
+</svg><span>Goa Trails</span></a>
+        <nav aria-label="Footer"><a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="itineraries.html">Itineraries</a>
+        <a href="tips.html" aria-current="page">Travel Tips</a>
+        <a href="trip.html">My Trip</a></nav>
+      </div>
+      <div class="credit"><span>Goa Trails · A student travel guide</span><span>AI-generated illustrations of real places</span></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="place-title">
+    <button class="dismiss round" aria-label="Close details"><span data-icon="close"></span></button>
+    <div id="detail"></div>
+  </dialog>
+  <div class="toast" role="status"></div>
+</body>
+</html>
